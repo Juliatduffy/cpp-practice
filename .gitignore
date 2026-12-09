@@ -1,0 +1,10 @@
+# Compiled binaries have no extension, so ignore every file without one
+*
+!*/
+!*.*
+
+# Debug symbols and editor settings
+*.dSYM/
+.vscode/
+reference/
+.DS_Store
