@@ -12,7 +12,7 @@ void print(__int128 n) {
     std::cout << (char)(n % 10 + '0');
 }
 
-__int128_t atoint128_t(std::string const & in)
+__int128_t stoint128_t(std::string const & in)
 {
     __int128_t res = 0;
     for (size_t i = 0; i < in.size(); ++i)
@@ -29,7 +29,7 @@ int main () {
     cin >> idx;
 
     
-    __int128 n = atoint128_t(idx);// + 100000000000000;
+    __int128 n = stoint128_t(idx);// + 100000000000000;
     while(startIdx >= s.size()){
         __int128 tn = (sqrt(8*(n - 5) + 1) - 1) / 2;
         __int128 nearest_root = (tn) * ((tn) + 1) / 2;
